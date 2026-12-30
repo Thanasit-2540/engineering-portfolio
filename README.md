@@ -16,4 +16,4 @@ Welcome to my engineering portfolio showcasing real-world industrial IoT, SCADA,
    - Two-step completion syncing directly with factory SQL databases.
 
 ## View Full Portfolio (PDF)
-👉 **[Click here to view Engineering Portfolio (PDF)](./Engineering_Portfolio_SCADA_CMMS.pdf)**
+👉 **[Click here to view Engineering Portfolio (PDF)](./Portfolio_Thanasit_Noiwat.pdf)**
